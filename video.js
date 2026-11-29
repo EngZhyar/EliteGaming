@@ -316,113 +316,180 @@ const videos = [
         link: "https://www.tiktok.com/@elitegaming210/video/7711043238357945618"
     }
 
-,
-        {image: "assets/crazy frog.jpg",
-        link:"https://www.tiktok.com/@elitegaming210/video/7711059267553365249"
-    
-    
-        }
-        ,
-        {image: "assets/crazy taxi.jpg",
+    ,
+    {
+        image: "assets/crazy frog.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7711059267553365249"
+    }
+    ,
+    {
+        image: "assets/crazy taxi.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711074604353146118"
-    
-    
-        },{image: "assets/curious goerge.jpg",
+    }, {
+        image: "assets/curious goerge.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711102255432355073"
-    
-
-        },
-        
-        {image: "assets/darkwatch.jpg",
+    },
+    {
+        image: "assets/darkwatch.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711368966341528833"
-     }
-
-   
-
-,{image: "assets/dbz 3.jpg",
+    }
+    , {
+        image: "assets/dbz 3.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711384921553718534"
-    ,
-    
-        }
         ,
-        
-        {image: "assets/dbz inifinte.jpg",
+    },
+    {
+        image: "assets/dbz inifinte.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711400317941861633"
-    ,
-    
-        },{image: "assets/dead to rights 1.jpg",
+        ,
+
+    }, {
+        image: "assets/dead to rights 1.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711425807406861574"
-    ,
-    
-        },{image: "assets/desert storm 1.jpg",
+        ,
+
+    }, {
+        image: "assets/desert storm 1.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711441877869792564"
-    ,
-    
-        },{image: "assets/desert storm 2.jpg",
+        ,
+
+    }, {
+        image: "assets/desert storm 2.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711459042031422721"
-    ,
-    
-        },{image: "assets/desney princces.jpg",
+        ,
+
+    }, {
+        image: "assets/desney princces.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711473551999552769"
-    ,
-    
-        },{image: "assets/destroy all humans 1.jpg",
+        ,
+
+    }, {
+        image: "assets/destroy all humans 1.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711736178881416466"
-    ,
-    
-        },{image: "assets/destroy all humans 2.jpg",
+        ,
+
+    }, {
+        image: "assets/destroy all humans 2.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711754105332485383"
-    
-    ,},
-{image: "assets/Don 2.jpg", link: "https://www.tiktok.com/@elitegaming210/video/7711770514431216948" 
 
-    
-    ,
-    
-        },{image: "assets/dora.jpg",
+        ,
+    },
+    {
+        image: "assets/Don 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7711770514431216948"
+        ,
+
+    }, {
+        image: "assets/dora.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711789107936087302"
-    ,
-    
-        },{image: "assets/downhill.jpg",
+        ,
+
+    }, {
+        image: "assets/downhill.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7711806585676385542"
-     ,
-     }
+        ,
+    }
 
-,
-{image: "assets/Dragon quest the journey.jpg", 
-link: "https://www.tiktok.com/@elitegaming210/video/7711828732666858804"
-,}
-,
-{image: "assets/Drakengard.jpg", 
-link: "https://www.tiktok.com/@elitegaming210/video/7712104326881152257"
     ,
-    
-        },{image: "assets/driv3r.jpg",
+    {
+        image: "assets/Dragon quest the journey.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7711828732666858804"
+        ,
+    }
+    ,
+    {
+        image: "assets/Drakengard.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7712104326881152257"
+        ,
+
+    }, {
+        image: "assets/driv3r.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7712122679276408070"
-    ,
-        
-        },{image: "assets/dynasty warriors 2.jpg",
+        ,
+
+    }, {
+        image: "assets/dynasty warriors 2.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7712143270679301428"
-    ,
-    
-        },{image: "assets/dynasty warriors 3.jpg",
+        ,
+
+    }, {
+        image: "assets/dynasty warriors 3.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7712160129986235654"
+        ,
+    }
     ,
-        }
-,
-{image: "assets/dynasty warriors 5.jpg",
+    {
+        image: "assets/dynasty warriors 5.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7712195870258777345"
-    ,
-    
-        },{image: "assets/dynasty warriors 5E.jpg",
+        ,
+
+    }, {
+        image: "assets/dynasty warriors 5E.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7712177648516025606"
+        ,
+
+    }
     ,
-    
-        }
+
+    {
+        image: "assets/downhill kurdish.png",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713270201638276353"
+
+        ,
+    }
+
+    , {
+        image: "assets/dynasty warriors 3x.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713219813451009281"
+        ,
+
+    }, {
+        image: "assets/dynasty warriors 4.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7712511116974230836"
+        ,
+
+    }, {
+        image: "assets/dynasty warriors 4x.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713237721287822593"
+        ,
+
+    }, {
+        image: "assets/dynasty warriors 5x.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7712177648516025606"
+        ,
+
+    }, {
+        image: "assets/dynasty warriors 6.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7712520688615116038"
 
 
+        ,
+    }, {
+        image: "assets/Enthusia Professional Racing - Subaru Impreza WRX STI.png",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713288939657858356"
+        ,
 
-   
+    }, {
+        image: "assets/eragon.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713304081409805569"
+        ,
+
+    }, {
+        image: "assets/evil dead.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713320517184343348"
+
+        ,
+    }, {
+        image: "assets/Extermination.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713599909131210036"
+        ,
+
+    }, {
+        image: "assets/f1 carrear challenge.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713616182523219252"
+        ,
+
+    }
 ];
 
 /* ---------------------------------------------------------
@@ -465,11 +532,11 @@ function hasVideo(image) {
    Open the video modal for a game
    --------------------------------------------------------- */
 function openVideo(image) {
-    const v      = getVideoByImage(image);
-    const id     = v ? extractTikTokId(v.link) : null;
+    const v = getVideoByImage(image);
+    const id = v ? extractTikTokId(v.link) : null;
     const player = document.getElementById('videoPlayer');
-    const title  = document.getElementById('videoTitle');
-    const modal  = document.getElementById('videoModal');
+    const title = document.getElementById('videoTitle');
+    const modal = document.getElementById('videoModal');
 
     if (!player || !modal) {
         if (typeof showToast === 'function') {
@@ -502,8 +569,7 @@ function openVideo(image) {
    --------------------------------------------------------- */
 function closeVideo() {
     const player = document.getElementById('videoPlayer');
-    const modal  = document.getElementById('videoModal');
+    const modal = document.getElementById('videoModal');
     if (player) player.src = 'about:blank';
-    if (modal)  modal.classList.add('hidden');
+    if (modal) modal.classList.add('hidden');
 }
-
