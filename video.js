@@ -31,10 +31,7 @@ const videos = [
         image: "assets/24.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7706165936155282689"
     },
-    {
-        image: "assets/50 cent.jpg",
-        link: "https://www.tiktok.com/@elitegaming210/video/7705881929341603078"
-    },
+ 
     {
         image: "assets/ace combat 5.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7705864096016518406"
