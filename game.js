@@ -27,10 +27,7 @@ const games = [
         image: "assets/24.jpg",
         size: 4.24
     },
-    {
-        image: "assets/50 cent.jpg",
-        size: 5.94
-    },
+
     {
         image: "assets/ace combat 5.jpg",
         size: 4.13
