@@ -487,6 +487,112 @@ const videos = [
         ,
 
     }
+
+
+
+
+    ,
+    {
+        image: "assets/f1 championship season 2000.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713631455947115777"
+        ,
+
+    }
+
+    ,
+    {
+        image: "assets/f1 racing champion.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713671299280669958"
+
+
+        ,
+    }, {
+        image: "assets/fahrenheit.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713696854340340993"
+        ,
+
+    }, {
+        image: "assets/fantastic 4 silver.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713990655147642120"
+        ,
+
+    }, {
+        image: "assets/fantastic 4.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7713966944914885940"
+        ,
+
+    }, {
+        image: "assets/fifa 1.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714007657635695873"
+        ,
+
+    }, {
+        image: "assets/fifa 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714063649836387590"
+        ,
+
+    }, {
+        image: "assets/fifa 3.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714327425697451265"
+        ,
+
+    }, {
+        image: "assets/fifa 4.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714626487776726273"
+        ,
+
+    }, {
+        image: "assets/fifa 5.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714363974871043380"
+        ,
+
+    }, {
+        image: "assets/fifa 6.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714382975378492680"
+        ,
+
+    }, {
+        image: "assets/fifa 7.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714782510948945204"
+        ,
+
+    }, {
+        image: "assets/fifa 8.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714399451443399988"
+        ,
+
+
+
+    }, {
+        image: "assets/fifa 10.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714426829490228487"
+        ,
+
+    }, {
+        image: "assets/fifa 11.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714703530468117812"
+        ,
+
+    }, {
+        image: "assets/fifa 12.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714759859534580993"
+        ,
+
+    }, {
+        image: "assets/fifa 13.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714744030206151937"
+        ,
+
+    }, {
+        image: "assets/fifa 14.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7714727465502985478"
+
+
+        ,
+    }
+
+
+   
 ];
 
 /* ---------------------------------------------------------
