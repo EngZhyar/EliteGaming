@@ -311,6 +311,10 @@ const games = [
         image: "assets/dead to rights 1.jpg",
         size: 2.01
     },
+      {
+        image: "assets/def jam ny.jpg",
+        size: 2.58
+    },
     {
         image: "assets/desert storm 1.jpg",
         size: 3.93
