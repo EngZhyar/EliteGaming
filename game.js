@@ -467,10 +467,6 @@ const games = [
         size: 4.35
     },
     {
-        image: "assets/fifa 9.jpg",
-        size: 4.37
-    },
-    {
         image: "assets/fifa 10.jpg",
         size: 4.37
     },
