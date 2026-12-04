@@ -596,6 +596,99 @@ const videos = [
     }
 
 
+   
+,
+{image: "assets/def jam ny.jpg",
+        link:"https://www.tiktok.com/@elitegaming210/video/7715124190768139538"
+    ,
+    
+        }
+
+    ,{image: "assets/fifa 9.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715066688860966196"
+    ,}
+
+,
+{image: "assets/FIFA street .jpg",
+ link:"https://www.tiktok.com/@elitegaming210/video/7715085532815953204"
+
+, }
+
+,
+{image: "assets/FIFA street 2.jpg",
+ link: "https://www.tiktok.com/@elitegaming210/video/7715101732107291910"
+
+    
+    ,}
+    ,
+    
+    {image: "assets/Final Armada.jpg",
+ link: "https://www.tiktok.com/@elitegaming210/video/7715139965625093377"
+
+,}
+,
+{image:"assets/Fight Club.jpg",
+link:"https://www.tiktok.com/@elitegaming210/video/7715164736043732276",
+
+    
+}
+
+,
+{image: "assets/finding nemo.jpg", 
+link: "https://www.tiktok.com/@elitegaming210/video/7715183521748225286"
+    ,
+    
+        }
+        
+        ,
+        {image: "assets/flatout 1.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715425182604709126"
+    ,
+    
+        }
+        
+        ,
+        {image: "assets/Flatout 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715400249593908486"
+    ,
+    
+        }
+        ,
+        
+        {image: "assets/flushed away.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715440727534144774"
+    
+    ,}
+    ,
+    
+    {image: "assets/Forbidden Siren.jpg", 
+link:"https://www.tiktok.com/@elitegaming210/video/7715456802363575558" 
+
+
+    ,
+    
+        }
+        ,
+        {image: "assets/ford racing 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715473053861399860"
+    ,
+    
+        }
+        ,
+        {image: "assets/ford racing 3.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715490558617062708"
+    ,
+    
+        }
+        ,
+        {image: "assets/formula one 04.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715508031252876550"
+    ,
+    
+        }
+
+
+
 ];
 
 /* ---------------------------------------------------------
