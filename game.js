@@ -557,10 +557,6 @@ const games = [
         image: "assets/getaway black monday.jpg",
         size: 3.91
     },
-    {
-        image: "assets/Getaway.jpg",
-        size: 4.18
-    }
     
     ,{image: "assets/Ghost Hunter.jpg", size: 3.90 }
 
