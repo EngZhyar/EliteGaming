@@ -689,6 +689,63 @@ link:"https://www.tiktok.com/@elitegaming210/video/7715456802363575558"
 
 
 
+,
+
+{image: "assets/formula one 06.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715548516877372678"
+    ,
+    
+        },{image: "assets/full spectrum.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715747248642018612"
+    ,
+    
+        },{image: "assets/G force.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715838816778505524"
+    ,
+    
+        },{image: "assets/garfield lasgana.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715882314475015430"
+    ,
+    
+        },{image: "assets/garfield.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715866085936876801"
+    ,
+    
+        },{image: "assets/genji dawn of samurai.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7715903975341444404"
+    ,
+    
+        },{image: "assets/getaway black monday.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7716174587586678017"
+    ,
+    
+        }
+,
+{image: "assets/Ghost Hunter.jpg",
+ link: "https://www.tiktok.com/@elitegaming210/video/7716190870222949633"
+
+    ,
+    
+        },{image: "assets/ghost rider.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7716210427423624449"
+    ,
+    
+        },{image: "assets/gladiator.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7716240466076847366"
+    ,
+    
+        },{image: "assets/god of war 1.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7716263712734055686"
+    ,
+    
+        }
+
+
+
+
+   
+
+
 ];
 
 /* ---------------------------------------------------------
