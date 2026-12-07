@@ -729,6 +729,8 @@ function hasVideo(image) {
 
 /* ---------------------------------------------------------
    Open the video modal for a game
+   --------------------------------------------------------- *//* ---------------------------------------------------------
+   Open the video modal (or direct TikTok link on mobile)
    --------------------------------------------------------- */
 function openVideo(image) {
     const v = getVideoByImage(image);
@@ -737,17 +739,24 @@ function openVideo(image) {
     const title = document.getElementById('videoTitle');
     const modal = document.getElementById('videoModal');
 
-    if (!player || !modal) {
+    if (!id || !v || !v.link) {
         if (typeof showToast === 'function') {
-            showToast('ڤیدیۆ پلەیەر بەردەست نییە', 'error');
+            showToast('ڤیدیۆ بۆ ئەم یاریە بەردەست نییە', 'error');
         }
         return;
     }
 
-    if (!id) {
-        if (typeof showToast === 'function') {
-            showToast('ڤیدیۆ بۆ ئەم یاریە بەردەست نییە', 'error');
-        }
+    const isMobileDevice =
+        window.innerWidth <= 768 ||
+        /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+
+    if (isMobileDevice) {
+        window.open(v.link, '_blank', 'noopener,noreferrer');
+        return;
+    }
+
+    if (!player || !modal) {
+        window.open(v.link, '_blank', 'noopener,noreferrer');
         return;
     }
 
@@ -762,7 +771,6 @@ function openVideo(image) {
     modal.classList.remove('hidden');
     player.src = 'https://www.tiktok.com/embed/v2/' + id;
 }
-
 /* ---------------------------------------------------------
    Close the video modal
    --------------------------------------------------------- */
