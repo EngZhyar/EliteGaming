@@ -634,10 +634,6 @@ const games = [
         size: 4.20
     },
     {
-        image: "assets/gta vice city stories.jpg",
-        size: 3.85
-    },
-    {
         image: "assets/gta vice city.jpg",
         size: 4.37
     }
