@@ -569,6 +569,10 @@ const games = [
         image: "assets/gladiator.jpg",
         size: 3.55
     },
+      {image:"assets/god of war betrrayl.jpg",
+        size:0.03
+    }
+    ,
     {
         image: "assets/god of war 1.jpg",
         size: 7.93
@@ -614,12 +618,12 @@ const games = [
         image: "assets/gta Faxir.png",
         size: 3.38
     },
-{image:"assets/Aziz waysy.jpg",size: 3.99},
+{image:"assets/Gta Aziz waysy.jpg",size: 3.99},
 {image:"assets/GTA kurdi.png",size:3.33},
 {image: "assets/gta ismail.jpg", size: 4.10 }, 
 {image: "assets/gta hama krmashani.jpg", size: 3.79 },
 {image: "assets/gta baxtyar salh.jpg", size: 4.28 },
-{image: "assets/awat.jpg", size: 4.19 }
+{image: "assets/gta awat bokani.jpg", size: 4.19 }
 ,
 
 
