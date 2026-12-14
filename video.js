@@ -876,7 +876,7 @@ link:"https://www.tiktok.com/@elitegaming210/video/7715456802363575558"
     
     
         },
-,{image:"assets/Aziz waysy.jpg",link: "https://www.tiktok.com/@elitegaming210/video/7718481310855007489",
+,{image:"assets/Gta Aziz waysy.jpg",link: "https://www.tiktok.com/@elitegaming210/video/7718481310855007489",
 
 },
 
