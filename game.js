@@ -712,10 +712,7 @@ const games = [
         image: "assets/hitman 2.jpg",
         size: 4.00
     },
-    {
-        image: "assets/hitman blood money.jpg",
-        size: 2.93
-    },
+
     {
         image: "assets/hitman contract.jpg",
         size: 4.05
