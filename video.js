@@ -867,50 +867,59 @@ link:"https://www.tiktok.com/@elitegaming210/video/7715456802363575558"
 
 
 
-
 ,
 
 
-{image: "assets/god of war 2 kurdi.jpg",
+    {
+        image: "assets/god of war 2 kurdi.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7718469400419978497"
-    
-    
-        },
-,{image:"assets/Gta Aziz waysy.jpg",link: "https://www.tiktok.com/@elitegaming210/video/7718481310855007489",
 
-},
 
-{image: "assets/gta hama krmashani.jpg", link: "https://www.tiktok.com/@elitegaming210/video/7718494004056247604" ,
+    }
+    , {
+        image: "assets/Gta Aziz waysy.jpg", link: "https://www.tiktok.com/@elitegaming210/video/7718481310855007489",
 
-},
-{image: "assets/heracles battle.jpg",
-        link:"https://www.tiktok.com/@elitegaming210/video/7718822377273969926"
-    ,
+    },
 
-      
-        },{image: "assets/heracles chariot.jpg",
+    {
+        image: "assets/gta hama krmashani.jpg", link: "https://www.tiktok.com/@elitegaming210/video/7718494004056247604",
+
+    },
+    {
+        image: "assets/heracles battle.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7718822377273969926"
+        ,
+
+
+    }, {
+        image: "assets/heracles chariot.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7719192742189927686"
-    ,
+        ,
 
-    
-    
-        },{image: "assets/history battle pacific.jpg",
+
+
+    }, {
+        image: "assets/history battle pacific.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7719204627748539649"
-    ,
-    
-        },{image: "assets/history battle rome.jpg",
+        ,
+
+    }, {
+        image: "assets/history battle rome.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7719217209167383809"
-    ,
-    
-        },{image: "assets/history civil war nation divided.jpg",
+        ,
+
+    }, {
+        image: "assets/history civil war nation divided.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7719264461604883764"
-    ,
-    
-        },{image: "assets/history civil war secret mission.jpg",
+        ,
+
+    }, {
+        image: "assets/history civil war secret mission.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7719226076932656390"
-    ,
-    
-        }
+        ,
+
+    }
+
 
 
 
