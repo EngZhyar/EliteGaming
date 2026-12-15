@@ -750,10 +750,7 @@ const games = [
         image: "assets/ice age 2.jpg",
         size: 2.33
     },
-    {
-        image: "assets/ice age 3.jpg",
-        size: 4.32
-    },
+    
     {
         image: "assets/ico.jpg",
         size: 0.51
