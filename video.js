@@ -922,6 +922,89 @@ link:"https://www.tiktok.com/@elitegaming210/video/7715456802363575558"
 
 
 
+,
+{
+        image: "assets/hitman 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719534638724631814"
+        ,
+
+    }, {
+        image: "assets/hitman contract.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719542303118921012"
+        
+
+    }, {
+        image: "assets/home alone.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719554930771594502"
+        
+
+
+    }, {
+        image: "assets/hudson selection.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719564406996110598"
+        
+
+
+    }
+,
+ {
+        image: "assets/god of war betrrayl.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719573893035412744"
+    }
+,
+{
+        image: "assets/hulk 2008.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719579473498197249"
+        
+
+    }, {
+        image: "assets/hulk ultimate.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719608917231193345"
+        
+
+    }, {
+        image: "assets/hulk.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719590160400272646"
+
+        ,
+    }, {
+        image: "assets/Hunter x Hunter.jpg", link: "https://www.tiktok.com/@elitegaming210/video/7719618134969290036"
+
+        ,
+
+    }, {
+        image: "assets/ice age 1.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719635599182810369"
+        ,
+
+    }, {
+        image: "assets/ice age 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719626562781383988"
+        ,
+
+    }, {
+        image: "assets/ico.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719903421855190324"
+        
+
+    }, {
+        image: "assets/increadible.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719916885852097800"
+        
+
+    }, {
+        image: "assets/indiana jones staff king.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719929421796281652"
+        
+
+    }, {
+        image: "assets/iron man.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719942021942709511"
+
+        
+    }
+
+
 
 
 
