@@ -31,24 +31,63 @@ const videoModal    = document.getElementById('videoModal');
 
 const toast = document.getElementById('toast');
 
-/* ---------------- STATE ---------------- */
-let selectedGames = [];
-let currentFilter = 'all';
-let currentSort   = 'default';
-let searchTerm    = '';
+/* ---------------- DRIVES & THRESHOLDS ----------------
+   - Set `enabled: true` to allow users to choose the drive,
+     or `enabled: false` to turn it OFF so users cannot choose it.
+   - `limit` is the hidden usable GB limit used for calculation.
+   ------------------------------------------------------- */
+const DRIVES = [
+    { id: 'flash16',  label: 'Flash 16GB',  limit: 14,    color: 'linear-gradient(90deg, #00c853, #69f0ae)', capacity: 16,   enabled: true },
+    { id: 'flash32',  label: 'Flash 32GB',  limit: 28,    color: 'linear-gradient(90deg, #26a69a, #80cbc4)', capacity: 32,   enabled: true },
+    { id: 'flash40',  label: 'Flash 40GB',  limit: 36,    color: 'linear-gradient(90deg, #29b6f6, #81d4fa)', capacity: 40,   enabled: true },
+    { id: 'flash64',  label: 'Flash 64GB',  limit: 58,    color: 'linear-gradient(90deg, #4CAF50, #8BC34A)', capacity: 64,   enabled: true },
+    { id: 'hard250',  label: 'Hard 250GB',  limit: 230,   color: 'linear-gradient(90deg, #00b4ff, #0066ff)', capacity: 250,  enabled: true },
+    { id: 'hard320',  label: 'Hard 320GB',  limit: 297.5, color: 'linear-gradient(90deg, #FFA500, #FF8C00)', capacity: 320,  enabled: true },
+    { id: 'hard500',  label: 'Hard 500GB',  limit: 464,   color: 'linear-gradient(90deg, #ff6b6b, #ff4444)', capacity: 500,  enabled: true },
+    { id: 'hard1000', label: 'Hard 1TB',    limit: 930,   color: 'linear-gradient(90deg, #ab47bc, #7b1fa2)', capacity: 1000, enabled: true }
+];
 
-/* ---------------- THRESHOLDS ---------------- */
-const FLASH_THRESHOLD     = 54;
-const HARD_250_THRESHOLD  = 230;
-const HARD_320_THRESHOLD  = 297.5;
-const HARD_500_THRESHOLD  = 464;
-const MAX_THRESHOLD       = 464;
+// Change this ID anytime to set which enabled drive starts selected by default
+const DEFAULT_DRIVE_ID = 'hard250';
+
+function getEnabledDrives() {
+    return DRIVES.filter(d => d.enabled !== false);
+}
+
+function getInitialDriveId() {
+    const enabled = getEnabledDrives();
+    if (enabled.length === 0) return '';
+    const foundDefault = enabled.find(d => d.id === DEFAULT_DRIVE_ID);
+    return foundDefault ? foundDefault.id : enabled[0].id;
+}
+
+/* ---------------- STATE ---------------- */
+let selectedGames   = [];
+let currentFilter   = 'all';
+let currentSort     = 'default';
+let searchTerm      = '';
+let selectedDriveId = getInitialDriveId();
+
+function syncSelectedDrive() {
+    const enabled = getEnabledDrives();
+    if (enabled.length === 0) {
+        selectedDriveId = '';
+        return;
+    }
+    const stillValid = enabled.some(d => d.id === selectedDriveId);
+    if (!stillValid) {
+        selectedDriveId = getInitialDriveId();
+    }
+}
 
 /* ---------------- INTRO ---------------- */
 window.addEventListener('load', () => {
     const imgSrc = introImage.getAttribute('src');
     introLeft.style.backgroundImage  = `url('${imgSrc}')`;
     introRight.style.backgroundImage = `url('${imgSrc}')`;
+
+    syncSelectedDrive();
+    initDriveSelector();
 
     setTimeout(() => {
         introScreen.classList.add('split');
@@ -107,18 +146,97 @@ function showToast(text, type = 'success') {
 
 /* ---------------- DRIVE INFO ---------------- */
 function getCurrentDriveInfo() {
-    const total = getTotalSize();
-    if (total <= FLASH_THRESHOLD) {
-        return { label: 'Flash 64GB', limit: FLASH_THRESHOLD, color: 'linear-gradient(90deg, #4CAF50, #8BC34A)', capacity: 64 };
-    } else if (total <= HARD_250_THRESHOLD) {
-        return { label: 'Hard 250GB', limit: HARD_250_THRESHOLD, color: 'linear-gradient(90deg, #00b4ff, #0066ff)', capacity: 250 };
-    } else if (total <= HARD_320_THRESHOLD) {
-        return { label: 'Hard 320GB', limit: HARD_320_THRESHOLD, color: 'linear-gradient(90deg, #FFA500, #FF8C00)', capacity: 320 };
-    } else if (total <= HARD_500_THRESHOLD) {
-        return { label: 'Hard 500GB', limit: HARD_500_THRESHOLD, color: 'linear-gradient(90deg, #ff6b6b, #ff4444)', capacity: 500 };
-    } else {
-        return { label: 'پڕە', limit: HARD_500_THRESHOLD, color: 'linear-gradient(90deg, #ff0000, #cc0000)', capacity: 500 };
+    syncSelectedDrive();
+    const enabled = getEnabledDrives();
+    if (enabled.length === 0) {
+        return { label: 'ناچالاک', limit: 0, color: 'linear-gradient(90deg, #ff0000, #cc0000)', capacity: 0 };
     }
+    return enabled.find(d => d.id === selectedDriveId) || enabled[0];
+}
+
+function getActiveLimit() {
+    return getCurrentDriveInfo().limit;
+}
+
+/* ---------------- DYNAMIC DRIVE SELECTOR ---------------- */
+let driveSelectModal = null;
+
+function initDriveSelector() {
+    storageLabel.style.cursor = 'pointer';
+    storageLabel.style.textDecoration = 'underline';
+    storageLabel.title = 'کلیك بکە بۆ هەڵبژاردنی فلاش یان هارد';
+
+    driveSelectModal = document.createElement('div');
+    driveSelectModal.id = 'driveSelectModal';
+    driveSelectModal.className = 'modal-overlay hidden';
+    driveSelectModal.innerHTML = `
+        <div class="modal-content" style="max-width:340px; text-align:center; padding:20px; border-radius:16px; background:#151822; color:#fff; border:1px solid rgba(255,255,255,0.12);">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+                <h3 style="margin:0; font-size:17px;">هەڵبژاردنی فلاش / هارد</h3>
+                <button type="button" id="closeDriveSelect" style="background:none; border:none; color:#fff; font-size:20px; cursor:pointer;">✕</button>
+            </div>
+            <div id="driveOptionsList" style="display:flex; flex-direction:column; gap:8px;"></div>
+        </div>
+    `;
+    document.body.appendChild(driveSelectModal);
+
+    renderDriveOptions();
+
+    storageLabel.addEventListener('click', (e) => {
+        e.stopPropagation();
+        syncSelectedDrive();
+        renderDriveOptions();
+        driveSelectModal.classList.remove('hidden');
+    });
+
+    document.getElementById('closeDriveSelect').addEventListener('click', () => {
+        driveSelectModal.classList.add('hidden');
+    });
+    driveSelectModal.addEventListener('click', (e) => {
+        if (e.target === driveSelectModal) driveSelectModal.classList.add('hidden');
+    });
+}
+
+function renderDriveOptions() {
+    const listEl = document.getElementById('driveOptionsList');
+    if (!listEl) return;
+    listEl.innerHTML = '';
+
+    const enabledDrives = getEnabledDrives();
+
+    if (enabledDrives.length === 0) {
+        listEl.innerHTML = `<div style="opacity:0.75; padding:12px;">هیچ فلاش یان هاردێک چالاک نییە</div>`;
+        return;
+    }
+
+    enabledDrives.forEach(drive => {
+        const isActive = selectedDriveId === drive.id;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.style.cssText = `
+            display:flex; justify-content:center; align-items:center;
+            padding:11px 14px; border-radius:10px; cursor:pointer; font-size:14px;
+            border: 1px solid ${isActive ? '#00b4ff' : 'rgba(255,255,255,0.12)'};
+            background: ${isActive ? 'rgba(0,180,255,0.18)' : 'rgba(255,255,255,0.05)'};
+            color:#fff;
+        `;
+        btn.textContent = drive.label;
+
+        btn.addEventListener('click', () => {
+            const total = getTotalSize();
+            if (total > drive.limit) {
+                showToast(`یاریە هەڵبژێردراوەکان لەم قەبارەیە زیاترن`, 'error');
+                return;
+            }
+            selectedDriveId = drive.id;
+            updateSummary();
+            renderGames();
+            driveSelectModal.classList.add('hidden');
+            showToast(`${drive.label} هەڵبژێردرا`);
+        });
+
+        listEl.appendChild(btn);
+    });
 }
 
 /* ---------------- FILTER + SORT ---------------- */
@@ -152,6 +270,7 @@ function renderGames() {
     gamesContainer.innerHTML = '';
     const list = getFilteredSortedGames();
     const totalSelected = getTotalSize();
+    const activeLimit = getActiveLimit();
     const isVideosMode = currentFilter === 'videos';
 
     if (list.length === 0) {
@@ -162,7 +281,7 @@ function renderGames() {
     list.forEach(game => {
         const isSelected     = selectedGames.includes(game.image);
         const potentialTotal = totalSelected + game.size;
-        const canSelect      = isSelected || (potentialTotal <= MAX_THRESHOLD);
+        const canSelect      = isSelected || (potentialTotal <= activeLimit);
         const videoAvailable = (typeof hasVideo === 'function') && hasVideo(game.image);
 
         const isDisabled = isVideosMode ? !videoAvailable : !canSelect;
@@ -219,12 +338,15 @@ function toggleGame(image) {
     const game = games.find(g => g.image === image);
     if (!game) return;
 
+    const activeLimit = getActiveLimit();
+    const drive = getCurrentDriveInfo();
+
     if (selectedGames.includes(image)) {
         selectedGames = selectedGames.filter(i => i !== image);
     } else {
         const total = getTotalSize();
-        if (total + game.size > MAX_THRESHOLD) {
-            showToast('بۆشایی هارد دیسکی 500GB پڕە', 'error');
+        if (total + game.size > activeLimit) {
+            showToast(`بۆشایی ${drive.label} پڕە`, 'error');
             return;
         }
         selectedGames.push(image);
@@ -281,9 +403,10 @@ function buildRequestMessage() {
 
     const total = getTotalSize();
     const count = selectedGames.length;
+    const drive = getCurrentDriveInfo();
 
     let message = names.join('\n');
-    message += `\n\nئەو یاریانەم دەوێ بە کۆدی ${total.toFixed(2)}.${count}`;
+    message += `\n\n${drive.label}\nئەو یاریانەم دەوێ بە کۆدی ${total.toFixed(2)}.${count}`;
     return message;
 }
 
@@ -375,6 +498,7 @@ document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
         pricesModal.classList.add('hidden');
         requestModal.classList.add('hidden');
+        if (driveSelectModal) driveSelectModal.classList.add('hidden');
         if (videoModal && !videoModal.classList.contains('hidden') && typeof closeVideo === 'function') {
             closeVideo();
         }
