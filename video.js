@@ -1003,6 +1003,102 @@ link:"https://www.tiktok.com/@elitegaming210/video/7715456802363575558"
 
         
     }
+,
+
+    {
+        image: "assets/gta Faxir.png",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720545556421938433"
+    },
+
+{image:"assets/GTA kurdi.png",
+    link:"https://www.tiktok.com/@elitegaming210/video/7720271062398700806"},
+
+{image: "assets/gta ismail.jpg", 
+    link: "https://www.tiktok.com/@elitegaming210/video/7720733424759196929"}, 
+
+{image: "assets/gta baxtyar salh.jpg", 
+    link: "https://www.tiktok.com/@elitegaming210/video/7720739108741516596" },
+
+{image: "assets/gta awat bokani.jpg",
+     link: "https://www.tiktok.com/@elitegaming210/video/7720754264154377473" }
+
+
+
+
+    ,{ image: "assets/jackie chan kurdish.jpeg", 
+        link: "https://www.tiktok.com/@elitegaming210/video/7720526484640648449"}
+
+    ,
+    {
+        image: "assets/jet li.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7719951970592722228"
+    },
+    
+    {
+        image: "assets/jet le kurdish.png",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720282761361116434"
+    },
+    {
+        image: "assets/jurasic hunter.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720259902656089345"
+    },
+
+  {
+        image: "assets/kamen rider blade.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720557672856096001"
+    },
+
+      {
+        image: "assets/kamen rider kabuto.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720578600138706177"
+    },
+    
+    {
+        image: "assets/kengo.jpg",
+        link:"https://www.tiktok.com/@elitegaming210/video/7720607872496848180"
+    },
+    {
+        image: "assets/killzone.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720617976541482292"
+    }
+
+    ,
+    {
+        image: "assets/king kong.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720636244912246068"
+    },
+    {
+        image: "assets/king route 66.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720644346139233537"
+    }
+    ,{image: "assets/Knight rider.jpg",
+         link: "https://www.tiktok.com/@elitegaming210/video/7720653649512271156" }
+,{image: "assets/Kyoushuu Kidou Butai - Kougeki Helicopter Senki.jpg",
+     link: "https://www.tiktok.com/@elitegaming210/video/7720672784057142529" }
+    ,
+    {
+        image: "assets/legend of wrestling.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720681857729170689"
+    },
+    {
+        image: "assets/lego batman.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720692833115655430"
+    },
+    {
+        image: "assets/lego starwars.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720700519051808006"
+    },
+
+    {
+        image: "assets/loony acm.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720719439645134086"
+    },
+    {
+        image: "assets/loony back.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7720710395828129025"
+    }
+
+
 
 
 
