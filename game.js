@@ -973,22 +973,7 @@ const games = [
         image: "assets/monster vs aliens.jpg",
         size: 3.08
     },
-    {
-        image: "assets/mortal kombat armegaddon.jpg",
-        size: 4.15
-    },
-    {
-        image: "assets/mortal kombat deadly.jpg",
-        size: 4.36
-    },
-    {
-        image: "assets/mortal kombat deception.jpg",
-        size: 4.37
-    },
-   {
-        image: "assets/mortal kombat shaolin monks.jpg",
-        size: 3.25
-    },
+   
 
     {
         image: "assets/moto gp3.jpg",
