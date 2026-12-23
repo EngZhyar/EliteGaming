@@ -1027,10 +1027,7 @@ const games = [
         image: "assets/nicktoons volcano.jpg",
         size: 1.16
     },
-    {
-        image: "assets/obscure.jpg",
-        size: 2.90
-    },
+    
     {
         image: "assets/one peace.jpg",
         size: 1.16
