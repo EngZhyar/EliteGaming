@@ -1010,10 +1010,7 @@ const games = [
         image: "assets/mr bean.jpg",
         size: 0.15
     },
-    {
-        image: "assets/narnia lion.jpg",
-        size: 2.86
-    },
+    
     {
         image: "assets/naruto ultimate ninja 5.jpg",
         size: 1.79
