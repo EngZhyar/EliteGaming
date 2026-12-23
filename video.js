@@ -1100,6 +1100,173 @@ link:"https://www.tiktok.com/@elitegaming210/video/7715456802363575558"
 
 
 
+,
+    {
+        image: "assets/lord aragon.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721016074237512961?lang=en"
+    },
+    {
+        image: "assets/lord fellewoship.jpg",
+        link:"https://www.tiktok.com/@elitegaming210/video/7721030385261497606?lang=en"
+    },
+    {
+        image: "assets/lord return king.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721040652078746881?lang=en"
+    },
+    {
+        image: "assets/lord third age.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721063428873293063?lang=en"
+    },
+    {
+        image: "assets/lord two tower.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721074957568068865?lang=en"
+    },
+    {
+        image: "assets/madagascar 1.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721084138551250177?lang=en"
+    },
+    {
+        image: "assets/madagascar 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721096046834617652?lang=en"
+    },
+    {
+        image: "assets/made man.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721105350451137793?lang=en"
+    },
+    {
+        image: "assets/mafia.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721121501902015745?lang=en"
+    },
+    {
+        image: "assets/man hunt 1.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721129812248530177?lang=en"
+    },
+    {
+        image: "assets/man hunt 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721285110359952658?lang=en"
+    },
+    {
+        image: "assets/Marvel quad.jpg",
+        link:"https://www.tiktok.com/@elitegaming210/video/7721356372872318209?lang=en"
+    }
+    ,{image: "assets/matrix.jpg",
+ link: "https://www.tiktok.com/@elitegaming210/video/7721368487809273094?lang=en" }
+
+    ,
+    {
+        image: "assets/max payne 1.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721376990627925300?lang=en"
+    },
+    {
+        image: "assets/maximo ghost.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721387310608076084?lang=en"
+    },
+    {
+        image: "assets/medal earopean.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721396174715948289?lang=en"
+    },
+    {
+        image: "assets/medal front.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721635016349895942?lang=en"
+    },
+    {
+        image: "assets/medal sun.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721440343555607814?lang=en"
+    },
+    {
+        image: "assets/medal vangaurd.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721404905591737652?lang=en"
+    }
+    ,{image: "assets/Meet the Robinsons.jpg",
+ link: "https://www.tiktok.com/@elitegaming210/video/7721754491107806471?lang=en" }
+
+    ,
+    {
+        image: "assets/mega man x8.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721769941027785985?lang=en"
+    },
+    {
+        image: "assets/mercenarise 1.jpg",
+        link:"https://www.tiktok.com/@elitegaming210/video/7721783806226648321?lang=en"
+    },
+    {
+        image: "assets/mercenarise 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721804159116414260?lang=en"
+    },
+    {
+        image: "assets/metal slug anthology.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721820277167983924?lang=en"
+    }
+    ,{image: "assets/Minority Report everybody runs.jpg", 
+link: "https://www.tiktok.com/@elitegaming210/video/7721830789717052724?lang=en" }
+
+    ,
+    {
+        image: "assets/mgs 2 son.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7721841505639468289?lang=en"
+    },
+    {
+        image: "assets/mgs 3 substence.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722125146537921793?lang=en"
+    },
+    {
+        image: "assets/midnight club 3.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722142986171125044?lang=en"
+    },
+    {
+        image: "assets/midnight club street.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722156883515215156?lang=en"
+    },
+ 
+
+
+
+
+
+
+    {
+        image: "assets/mission impossible.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722164310817934644?lang=en"
+    },
+    {
+        image: "assets/monster house.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722186075451526401?lang=en"
+    },
+    {
+        image: "assets/monster hunter.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722199610697076020?lang=en"
+    },
+    {
+        image: "assets/monster inc.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722215202485325057?lang=en"
+    },
+    {
+        image: "assets/monster vs aliens.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722226307932867892?lang=en"
+    },
+    {
+        image: "assets/mortal kombat armegaddon.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722237664107236660?lang=en"
+    },
+    {
+        image: "assets/mortal kombat deadly.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722240786753965364?lang=en"
+    },
+    {
+        image: "assets/mortal kombat deception.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722342255746419969?lang=en"
+    },
+   {
+        image: "assets/mortal kombat shaolin monks.jpg",
+        link: 3.25
+    },
+
+   {
+        image: "assets/altered beast.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7706574524967390516?lang=en"
+    },
+
+
 
 
 
