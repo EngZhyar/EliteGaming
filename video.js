@@ -63,10 +63,7 @@ const videos = [
         image: "assets/alone in the dark new nightmare.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7706559140000320774"
     },
-    {
-        image: "assets/altered beast.jpg",
-        link: "https://www.tiktok.com/@elitegaming210/video/7706559140000320774"
-    },
+
     {
         image: "assets/army men rts.jpg",
         link: "https://www.tiktok.com/@elitegaming210/video/7706596212224298292"
