@@ -1025,10 +1025,6 @@ const games = [
         size: 8.74
     },
     {
-        image: "assets/onimusha warlord.jpg",
-        size: 3.76
-    },
-    {
         image: "assets/open season.jpg",
         size: 4.35
     },
