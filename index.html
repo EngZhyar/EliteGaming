@@ -13,7 +13,7 @@
 <!-- ================= INTRO SPLASH ================= -->
 <div id="introScreen" class="intro-screen">
     <div class="intro-bg"></div>
-    <div class="intro-left"  id="introLeft"></div>
+    <div class="intro-left" id="introLeft"></div>
     <div class="intro-right" id="introRight"></div>
     <div class="intro-center">
         <img id="introImage" src="assets/elitegaming.jpeg" alt="EliteGaming">
@@ -52,11 +52,13 @@
         <!-- ACTION BAR -->
         <section class="action-bar">
             <button class="action-btn drive-btn" id="driveBtn">
-                <span>💰</span> نرخەکان
+                <span></span> چۆنیەتی بەکارهێان
             </button>
+
             <button class="action-btn clear-btn" id="clearSelection">
                 <span>🗑</span> سڕینەوە
             </button>
+
             <button class="action-btn request-btn" id="sendGamesBtn">
                 <span>📤</span> ناردنی داواکاری
             </button>
@@ -95,55 +97,21 @@
 
 </div>
 
-<!-- ================= PRICES MODAL ================= -->
+<!-- ================= INFORMATION MODAL ================= -->
 <div class="modal-overlay hidden" id="pricesModal">
-    <div class="modal-box prices-modal-box">
+    <div class="modal-box information-modal-box">
+
         <button class="modal-close" data-close>✕</button>
-        <h2 class="modal-title">نرخەکان</h2>
-        <p class="modal-sub"> نرخەکان  </p>
 
-        <div class="price-cards">
+        <h2 class="modal-title">چۆنیەتی بەکارهێان</h2>
 
-
-
-                      <div class="price-card">
-                <div class="price-card-top">
-                    <div class="price-card-icon">🎮</div>
-                    <div class="price-card-title"> PS2 بە هارد 250GB</div>
-                </div>
-                <div class="price-card-desc">
-خۆت یاریەکان دیاری دەکەی تا پڕ دەبێت کە دەکاتە زیاتر لە  60 یاری و زەمانی هەفتەیەکی لەگەڵە
-دوو دەسك ,
-خەزن 32MB,
-هارد 250GB,
-وایەری کارەبا و فیشە,
-کامل ئەشیایە
-                </div>
-                <div class="price-card-bottom">
-                    <div class="price-card-price">75,000 IQD</div>
-                </div>
-            </div>
-
-
-
-
-
-  <div class="price-card">
-                <div class="price-card-top">
-                    <div class="price-card-icon">💾</div>
-                    <div class="price-card-title">هارد 250GB</div>
-                </div>
-                <div class="price-card-desc">
-خۆت یاریەکان دیاری دەکەی تا پڕ دەبێت و زەمانی هەفتەیەکی لەگەڵە
-                </div>
-                <div class="price-card-bottom">
-                    <div class="price-card-price">30,000 IQD</div>
-                </div>
-            </div>
-
-            
-
+        <div class="information-video-wrap">
+            <video id="informationVideo" controls playsinline preload="metadata">
+                <source src="information/how.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
         </div>
+
     </div>
 </div>
 
@@ -202,5 +170,72 @@
 <script src="game.js"></script>
 <script src="video.js"></script>
 <script src="script.js"></script>
+
+<!-- ================= INFORMATION VIDEO STYLE & SCRIPT ================= -->
+<style>
+.information-modal-box {
+    width: min(90%, 750px);
+    max-width: 750px;
+    padding: 20px;
+}
+
+.information-video-wrap {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #000;
+    margin-top: 15px;
+}
+
+.information-video-wrap video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+@media (max-width: 600px) {
+    .information-modal-box {
+        width: 94%;
+        padding: 14px;
+    }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const infoButton = document.getElementById("driveBtn");
+    const infoModal = document.getElementById("pricesModal");
+    const infoVideo = document.getElementById("informationVideo");
+
+    // Open information modal
+    infoButton.addEventListener("click", function () {
+        infoModal.classList.remove("hidden");
+    });
+
+    // Close modal
+    infoModal.querySelectorAll("[data-close]").forEach(function (button) {
+        button.addEventListener("click", function () {
+            infoModal.classList.add("hidden");
+            infoVideo.pause();
+            infoVideo.currentTime = 0;
+        });
+    });
+
+    // Close when clicking outside the modal
+    infoModal.addEventListener("click", function (event) {
+        if (event.target === infoModal) {
+            infoModal.classList.add("hidden");
+            infoVideo.pause();
+            infoVideo.currentTime = 0;
+        }
+    });
+
+});
+</script>
+
 </body>
 </html>
