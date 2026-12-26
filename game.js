@@ -1209,10 +1209,6 @@ const games = [
     {
         image: "assets/prince two.jpg",
         size: 4.05
-    },
-    {
-        image: "assets/prisoner of war.jpg",
-        size: 1.87
     }
     
     ,{image: "assets/project snow blind.jpg", size: 1.65 }
