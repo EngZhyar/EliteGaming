@@ -390,10 +390,6 @@ const games = [
     {
         image: "assets/dynasty warriors 5x.jpg",
         size: 4.06
-    },
-    {
-        image: "assets/dynasty warriors 6.jpg",
-        size: 7.15
     }
     
 ,{image: "assets/Enthusia Professional Racing - Subaru Impreza WRX STI.png", size: 1.19 }
