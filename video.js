@@ -1266,6 +1266,178 @@ link: "https://www.tiktok.com/@elitegaming210/video/7721830789717052724?lang=en"
 
 
 
+    
+
+    {
+        image: "assets/moto gp3.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722894596589571380"
+    },
+    {
+        image: "assets/moto gp4.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722906408081149192"
+    },
+    {
+        image: "assets/moto gp7.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722914737775840513"
+    },
+    {
+        image: "assets/moto gp8.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722921518635797767"
+    },
+    {
+        image: "assets/mr bean.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7722949239919185158"
+    },
+    {
+        image: "assets/naruto ultimate ninja 5.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723127873879493906"
+    },
+    {
+        image: "assets/nfs hot pursot 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723141481225145606"
+    },
+    {
+        image: "assets/nicktoons attack toybots.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723162138281348358"
+    },
+    {
+        image: "assets/nicktoons volcano.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723151999251795252"
+    },
+  
+    {
+        image: "assets/one peace.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723178250431630598"
+    }
+    ,{image: "assets/onimusha 3.jpg",
+ link: "https://www.tiktok.com/@elitegaming210/video/7723192167732186374" }
+
+    ,
+    {
+        image: "assets/onimusha dawn.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723302230102756614"
+    },
+  
+    {
+        image: "assets/open season.jpg",
+        link:"https://www.tiktok.com/@elitegaming210/video/7723609674360147206"
+    },
+    {
+        image: "assets/over the hedge.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723623106761346312"
+    }
+    ,{ image: "assets/Pac man world2.jpg",
+ link: "https://www.tiktok.com/@elitegaming210/video/7723706340878601524"}
+
+    ,
+    {
+        image: "assets/panda.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723718423993404678"
+    },
+
+
+    {
+        image: "assets/pirate carrebean world.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7723844742840192308"
+    },
+    {
+        image: "assets/pirate carribean legend.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724007241543650612"
+    },
+    {
+        image: "assets/pitfall.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724016602408176897"
+    },
+    {
+        image: "assets/pk out of shadow.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724024729803181318"
+    },
+    {
+        image: "assets/police chase.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724074260301417780"
+    },
+    {
+        image: "assets/predator.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724083208320453940"
+    },
+    {
+        image: "assets/prince sand.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724091974915083572"
+    },
+    {
+        image: "assets/prince two.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724032870523653382"
+    }
+    
+    ,{image: "assets/project snow blind.jpg",
+ link: "https://www.tiktok.com/@elitegaming210/video/7724041575566871814"}
+
+    ,
+    {
+        image: "assets/psi ops.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724050328290659585"
+    },
+
+  {
+        image: "assets/power rangers dino.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724066054502141236"
+    },
+    
+    {
+        image: "assets/punisher.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724215777649298694"
+    },
+    {
+        image: "assets/quack 3.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724225471075929351"
+    },
+    {
+        image: "assets/rainbow 3.jpg",
+        link: 2.43
+    },
+    {
+        image: "assets/rainbow lockdown.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724356208978693394"
+    },
+    {
+        image: "assets/rataouille.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724366701860605185"
+    }
+
+    
+    ,{image: "assets/Ratchet&Clank 2 Going Commando.jpg", 
+link: "https://www.tiktok.com/@elitegaming210/video/7724376412022426886"}
+
+    
+    ,{image: "assets/Rayman M.jpg", 
+link: "https://www.tiktok.com/@elitegaming210/video/7724383605023198516" }
+
+    ,
+    {
+        image: "assets/rebel riders.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724391323960216884"
+    },
+    {
+        image: "assets/red dead.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724409779732434177"
+    },
+    {
+        image: "assets/red faction 1.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724444711691308295"
+    },
+    {
+        image: "assets/red faction 2.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724453906582981889"
+    },
+       {
+        image: "assets/reservoir dogs.jpg",
+        link: "https://www.tiktok.com/@elitegaming210/video/7724467468495817990"
+    },
+
+
+
+
+
 
 
 
