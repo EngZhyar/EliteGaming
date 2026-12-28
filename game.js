@@ -1268,10 +1268,7 @@ const games = [
         image: "assets/red faction 2.jpg",
         size: 2.07
     },
-    {
-        image: "assets/reign of fire.jpg",
-        size: 1.74
-    },
+    
     {
         image: "assets/reservoir dogs.jpg",
         size: 3.45
